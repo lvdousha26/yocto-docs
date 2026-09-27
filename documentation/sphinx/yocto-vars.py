@@ -50,7 +50,8 @@ def yocto_vars_env_get_outdated(app: Sphinx, env, added, changed, removed):
     for p in Path(app.srcdir).rglob("*.rst"):
         if PATTERN.search(p.read_text()):
             p_rel_no_ext = p.relative_to(app.srcdir).parent / p.stem
-            docs.append(str(p_rel_no_ext))
+            if str(p_rel_no_ext) in env.found_docs:
+                docs.append(str(p_rel_no_ext))
     return docs
 
 def yocto_vars_build_finished(app: Sphinx, exception):

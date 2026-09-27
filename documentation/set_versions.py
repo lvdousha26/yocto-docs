@@ -100,6 +100,7 @@ print(f"devbranch calculated to be {devbranch}")
 print(f"ltsseries calculated to be {ltsseries}")
 
 ourversion = None
+branch_override = os.environ.get("YOCTO_DOCS_BRANCH")
 ourseries = None
 ourbranch = None
 bitbakeversion = None
@@ -126,7 +127,7 @@ except subprocess.CalledProcessError:
 # Try and figure out what we are
 tags = subprocess.run(["git", "tag", "--points-at", "HEAD"],
                       stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True).stdout
-for t in tags.split():
+for t in ([] if branch_override else tags.split()):
     if t.startswith("yocto-"):
         ourversion = t[6:]
         # remove "_MX" milestone information to get the series
@@ -147,6 +148,7 @@ if ourversion is None:
     branch = subprocess.run(["git", "branch", "--show-current"],
                             stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                             universal_newlines=True).stdout.strip()
+    branch = branch_override or branch
 
     if branch == "" or branch not in list(release_series.keys()) + ["master", "master-next"]:
         # We're not on a known release branch so we have to guess. Compare the

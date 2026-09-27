@@ -5,6 +5,8 @@
 # from the environment for the first two.
 SPHINXOPTS     ?= -W --keep-going -j auto
 SPHINXBUILD    ?= python3 -m sphinx
+PYTHON        ?= python3
+ZH_JOBS       ?= 2
 # Release notes are excluded because they contain contributor names and commit messages which can't be modified
 VALEOPTS       ?= --no-wrap --glob '!migration-guides/release-notes-*.rst'
 SOURCEDIR      = .
@@ -21,7 +23,10 @@ endif
 help:
 	@$(SPHINXBUILD) -M help "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS)
 
-.PHONY: all checks help Makefile clean stylecheck publish latexpdf
+.PHONY: all checks help Makefile clean stylecheck publish latexpdf html-zh
+
+html-zh:
+	$(PYTHON) tools/build-zh --jobs $(ZH_JOBS)
 
 publish: Makefile checks epub latexpdf html singlehtml
 	rm -rf $(BUILDDIR)/$(DESTDIR)/

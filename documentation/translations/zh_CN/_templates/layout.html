@@ -1,0 +1,15 @@
+{# SPDX-License-Identifier: CC-BY-SA-2.0-UK #}
+{% extends "!layout.html" %}
+{% block menu %}
+  {{ super() }}
+  <p class="caption"><span class="caption-text">项目仓库</span></p>
+  <ul>
+    <li><a href="https://git.yoctoproject.org/yocto-docs/">Yocto 官方文档仓库</a></li>
+    <li><a href="https://github.com/processmission/yocto-docs/tree/docs-zh">中文文档维护仓库</a></li>
+  </ul>
+{% endblock %}
+{% block extrabody %}{% endblock %}
+{% block extrahead %}
+  {{ super() }}
+  <link rel="alternate" hreflang="en" href="{{ upstream_docs_url }}{{ pagename }}.html">
+{% endblock %}
