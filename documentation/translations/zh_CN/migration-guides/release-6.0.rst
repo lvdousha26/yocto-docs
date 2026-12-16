@@ -11,3 +11,5 @@
    release-notes-6.0.1
    release-notes-6.0.2
    release-notes-6.0.3
+   release-notes-6.0.4
+   release-notes-6.0.5
