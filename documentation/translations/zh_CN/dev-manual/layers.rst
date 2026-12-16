@@ -329,7 +329,7 @@ BSP 层需要通过 COMMON 与 BSP。
 
 构建系统使用新层前，需在 :term:`Build Directory` 的
 :ref:`structure-build-conf-bblayers.conf` 中，将层路径加入 :term:`BBLAYERS`。
-下面启用 ``meta-mylayer``，注意它位于之前检出的官方 ``poky`` 仓库之外::
+以下示例说明如何启用新层 ``meta-mylayer``::
 
    # POKY_BBLAYERS_CONF_VERSION is increased each time build/conf/bblayers.conf
    # changes incompatibly

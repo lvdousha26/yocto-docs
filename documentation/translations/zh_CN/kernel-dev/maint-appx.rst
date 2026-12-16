@@ -23,7 +23,7 @@ Yocto Project 发行版发布。团队通过编译和执行产品中每个 BSP �
 保存内核元数据的 ``yocto-kernel-cache``::
 
    $ git clone https://git.yoctoproject.org/linux-yocto-4.12
-   $ git clone https://git.yoctoproject.org/linux-kernel-cache
+   $ git clone https://git.yoctoproject.org/yocto-kernel-cache
 
 设置 Yocto Project Linux 内核本地 Git 仓库的方法，见
 “:ref:`kernel-dev/common:preparing the build host to work on the kernel`” 一节。
@@ -38,7 +38,7 @@ Yocto Project 发行版发布。团队通过编译和执行产品中每个 BSP �
 
    $ cd ~/linux-yocto-4.12
    $ git checkout -b my-kernel-4.12 remotes/origin/standard/beagleboard
-   $ cd ~/linux-kernel-cache
+   $ cd ~/yocto-kernel-cache
    $ git checkout -b my-4.12-metadata remotes/origin/yocto-4.12
 
 .. note::

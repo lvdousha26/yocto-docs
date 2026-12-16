@@ -18,9 +18,9 @@
       "translation_sha256": "29519b0e1910cbbc253006c01480f0fb863415ceac2a95a38e5786cbe757f616"
     },
     "brief-yoctoprojectqs/index.rst": {
-      "upstream_sha256": "f6019cf9dd7ed3b518f83c82cb45d77a7600302d745841d6d9b3630b9d05c8b5",
-      "source_sha256": "f6019cf9dd7ed3b518f83c82cb45d77a7600302d745841d6d9b3630b9d05c8b5",
-      "translation_sha256": "51d8de1005b9363a1acdc1cdefaa9d3b6fcce42e3e5885f88e470c34497edcf8"
+      "upstream_sha256": "a1f0a72219bda3025ddc7301ad7eb8337c76e9511ae0a05c75471dae8ba2357b",
+      "source_sha256": "09ace93150097b51be160d2632e2e375675f0c904afdb0397d428b662e513dcc",
+      "translation_sha256": "4c63f423c9cd71976a7ee5377b0e1bafce522ebc04b3d82698def1fee9566f84"
     },
     "bsp-manual/bsp.rst": {
       "upstream_sha256": "0383ee1825aea1670739fe166af0ab451953db517fc9c6649ecd01f1e6da7838",
@@ -168,9 +168,9 @@
       "translation_sha256": "4e3dcfe191a1a7271fcf2ef61183ff1f22bf59bdf545a1d0ff3be136a078a500"
     },
     "dev-manual/layers.rst": {
-      "upstream_sha256": "b41abe30725d263b102e6f98fbc4b020a23715d78728f66c39134db742938234",
-      "source_sha256": "b41abe30725d263b102e6f98fbc4b020a23715d78728f66c39134db742938234",
-      "translation_sha256": "3430e8cdc556ab28f70f0b11051cd3b8bcba902fc8e46cb69c05e02b188e40ea"
+      "upstream_sha256": "5b6ad0fa44620b5bf946d67837c35c4240133a6643ead9888213277940566f37",
+      "source_sha256": "6000a0f8724572625384a377d78063ff38d61cf98700fdba327898bc40fd32b5",
+      "translation_sha256": "24f15cb49d003458692ce8ea6dc5b58739bc2d4c7c1774f88fdcef8cc1217d45"
     },
     "dev-manual/libraries.rst": {
       "upstream_sha256": "d0332b21228e6258f52c5bb26f523e8f272260c024d9b40aef163aa1436fd957",
@@ -208,9 +208,9 @@
       "translation_sha256": "4e9d73c9f7ae0c7e1c8781611006611bd7dcf8cfbb332f2a45c7cda237ccc104"
     },
     "dev-manual/poky-manual-setup.rst": {
-      "upstream_sha256": "bd3a8a4e2d896d1eda8d624b8842d1c92f7d66c7cdcf120c322d2078e2414ba8",
-      "source_sha256": "bd3a8a4e2d896d1eda8d624b8842d1c92f7d66c7cdcf120c322d2078e2414ba8",
-      "translation_sha256": "fa809a3fe0d06fe8ba9a179e94492eb6b49f626bb071f6abdb4c5a002b678f9d"
+      "upstream_sha256": "159df6f5655a1c28174943edaf398cd348b552cbe59102b9e4a80bb2d5f6ac75",
+      "source_sha256": "159df6f5655a1c28174943edaf398cd348b552cbe59102b9e4a80bb2d5f6ac75",
+      "translation_sha256": "0c9ee8cbd637b498347b92cf7352c6a946c91b3f9df2a75ee31ea9f9441f99ef"
     },
     "dev-manual/prebuilt-libraries.rst": {
       "upstream_sha256": "bbd177b0f1ea347662de7af73adaa87bfe981823d224d8e13e1f8ba3ec840e52",
@@ -268,9 +268,9 @@
       "translation_sha256": "180ff54bc37808fff25ff6f9fd44125769795e6d6be0b6e892105f4c7c1a115b"
     },
     "dev-manual/wic.rst": {
-      "upstream_sha256": "49d295b10413010816669fe66c7d52d1f19a549b752e1202517fd84fb7c42579",
-      "source_sha256": "49d295b10413010816669fe66c7d52d1f19a549b752e1202517fd84fb7c42579",
-      "translation_sha256": "39319c0c38c0c6ac16b70f27e2d7a27e981449b2c5b73ac08c40ff29c6780c4b"
+      "upstream_sha256": "0f7a0ca4fe3f5d12109d9abe1035ff6d067117c64925aa8f06aae9d69a4ab01b",
+      "source_sha256": "8c4c695f11a18312fe5ee06582caf123e88ebfaa2d88b2facb71ba5c4dd451d7",
+      "translation_sha256": "fd3ace1c30d3807f3563ec8da7634f28d8cb5f3359b25e4203c3712361019fed"
     },
     "dev-manual/x32-psabi.rst": {
       "upstream_sha256": "366d712803e288e869553428aa2cc4180f36833180b06409af3668a05afc7e0b",
@@ -323,9 +323,9 @@
       "translation_sha256": "e61690cd31301e947b626f27d5e3d66ce1cc2258dac3b994356f48850012cde4"
     },
     "kernel-dev/maint-appx.rst": {
-      "upstream_sha256": "9c6f922da02f56bde86c31ca2d69c6029c40027f21e7147280f2d8383e7259ac",
-      "source_sha256": "9c6f922da02f56bde86c31ca2d69c6029c40027f21e7147280f2d8383e7259ac",
-      "translation_sha256": "b59bd1cb798b4ebd7e5ed46c15539f0b27154bab01c3e3dfb59830af108f8bef"
+      "upstream_sha256": "24310871e4bc65b6c03eb5ca9ef04723bced2cb2605cce2ceaa7897eaf037e1f",
+      "source_sha256": "24310871e4bc65b6c03eb5ca9ef04723bced2cb2605cce2ceaa7897eaf037e1f",
+      "translation_sha256": "0a9e8cce469f3f392206e1d894052a1d405b7442feafcf9e4166d1d67a4752cb"
     },
     "migration-guides/index.rst": {
       "upstream_sha256": "cadcdff2d0d996ec8d9fe36b5da05c6d900cbf56028d38dbfd4410bc763fe9ed",
@@ -858,9 +858,9 @@
       "translation_sha256": "88578b493092b6cfc8e7fe83fd51704e50eef13eb8ae84e5db73a011f51e3fb9"
     },
     "migration-guides/release-notes-5.0.17.rst": {
-      "upstream_sha256": "527153643701c6cc88d3f87daad26ddd006684cc222deb07a45b1aa527e60a26",
-      "source_sha256": "527153643701c6cc88d3f87daad26ddd006684cc222deb07a45b1aa527e60a26",
-      "translation_sha256": "d215ed7bb7611442f470ef63bd50cdec104b0615f40d76b6115a699ef43eebc6"
+      "upstream_sha256": "e28fff459bec3bb38b3f55e2ab3627f2027c3edefb7a135a39aa8771c6b3c29f",
+      "source_sha256": "e28fff459bec3bb38b3f55e2ab3627f2027c3edefb7a135a39aa8771c6b3c29f",
+      "translation_sha256": "d625c82be7444ce023577abe11d16b4270befb5c4eb7f4d8a7a4a3316b8ab20b"
     },
     "migration-guides/release-notes-5.0.18.rst": {
       "upstream_sha256": "89fa13d133bd36fbd81ec56ef8ffe61b33a36be1f743065566bae02537e70b1b",
@@ -1073,9 +1073,9 @@
       "translation_sha256": "f740851a5a8985bef2638aed814d3ae6baf2060008d34cb4da37bb122aa3ed61"
     },
     "ref-manual/classes.rst": {
-      "upstream_sha256": "01a1cd692a5e9906a1a986f34b2e58cefc8d4e4c23909c437f0c69be4b31cdbf",
-      "source_sha256": "01a1cd692a5e9906a1a986f34b2e58cefc8d4e4c23909c437f0c69be4b31cdbf",
-      "translation_sha256": "3b3b1e2b7900975fe188b1a49668a7545a0f9c0c57c89c85bbd3101261c79378"
+      "upstream_sha256": "41dc5d3dfaf03086ef3ce55a1b601f32525c91d315c9252b0768ad6c2f6649df",
+      "source_sha256": "46a2cf0a2acbf2d5072cf7dc5f2e317c3c08d885ceda9535267196cf76a4882a",
+      "translation_sha256": "a956f8f9b11c61704a55ea4acc6d6f7303cf00656f39abe476a3f35d617430df"
     },
     "ref-manual/devtool-reference.rst": {
       "upstream_sha256": "02a55e4a12dccb33a7b34069801a05e0d0657f3e97a38007aaa2e064d191d12e",
@@ -1093,9 +1093,9 @@
       "translation_sha256": "96a621e9a241ccb994bb1c1183f10e28e31cac75dabf873fccc291a500daa1ef"
     },
     "ref-manual/fragments.rst": {
-      "upstream_sha256": "365ba418f4bf366cd87db6a9ca832c4c3b7c250873228a838f55bb36412b5646",
-      "source_sha256": "365ba418f4bf366cd87db6a9ca832c4c3b7c250873228a838f55bb36412b5646",
-      "translation_sha256": "54243f865169de10dbcf7c17434f29503bfed5181171cafa6fdbf63fd6cc896f"
+      "upstream_sha256": "d61a9cbd68b42e3855fac852e08b1ad4057d54054741b23d292b594b01616b5c",
+      "source_sha256": "0d32f5c30cdc8b83dcf4a20659be37aec3da8d13ac1acf6d3237a666f270f539",
+      "translation_sha256": "77a9c07d0ae128219c10c6318fa8f9ee8f9c73e11df24413363d3633a4dedcf3"
     },
     "ref-manual/images.rst": {
       "upstream_sha256": "041fb0d64923caf3d01eb0cd15abb7af27f50c306cac478bbf006b0718f4688e",
@@ -1238,9 +1238,9 @@
       "translation_sha256": "8e7891075e7b3debdb5fa84a413cb61e91cb729f3d7c5f9e76f39f9d97da11f2"
     },
     "security-manual/vulnerabilities.rst": {
-      "upstream_sha256": "fa5aa214bb1742b96ec20cf5338b9ca5dac70419e2b5dc8a18bd2184aca31bd7",
-      "source_sha256": "fa5aa214bb1742b96ec20cf5338b9ca5dac70419e2b5dc8a18bd2184aca31bd7",
-      "translation_sha256": "ac7d4619d21f8a9770df4b5296508895b3e0fb485f5be8246f2000895b1a5beb"
+      "upstream_sha256": "f60500456d4ca01d63cbbaedce982ce83845d1c5fd37ec67284abc95c927fb42",
+      "source_sha256": "f60500456d4ca01d63cbbaedce982ce83845d1c5fd37ec67284abc95c927fb42",
+      "translation_sha256": "2147094182a863653673721586c66f579b5fbb457f0d5bdd6352cf9bcd97f61c"
     },
     "security-reference/index.rst": {
       "upstream_sha256": "566a41c89217b12ffaeb5e30b31fc07996c39dc67c60bb56dfe3e70192c632e2",

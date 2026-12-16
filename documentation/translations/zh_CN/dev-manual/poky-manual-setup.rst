@@ -99,7 +99,7 @@ Yocto Project 还提供发行版本的源码归档包，可从 :yocto_dl:`/relea
 
        .. code-block:: console
 
-         $ bitbake-config-build enable-fragment core/yocto/sstate-mirror-cdn
+         $ bitbake-config-build enable-fragment oe-core/yocto/sstate-mirror-cdn
 
        哈希等价服务器需要 9.1 或更高版本的 Python websockets 模块。
        Debian GNU/Linux 12（Bookworm）及更高版本、Fedora、CentOS Stream 9

@@ -49,7 +49,7 @@
 --------------------------------------
 
 :ref:`ref-bitbake-config-build-show-fragment` 命令用于显示片段的位置和值。
-例如，运行 ``bitbake-config-build show-fragment core/yocto/sstate-mirror-cdn``
+例如，运行 ``bitbake-config-build show-fragment oe-core/yocto/sstate-mirror-cdn``
 将显示 :ref:`ref-fragments-core-yocto-sstate-mirror-cdn` 片段的内容。
 
 .. _ref-bitbake-config-build-enable-fragment:
@@ -66,7 +66,7 @@
 
 例如，以下命令启用 :ref:`ref-fragments-core-yocto-sstate-mirror-cdn` 片段::
 
-   bitbake-config-build enable-fragment core/yocto/sstate-mirror-cdn
+   bitbake-config-build enable-fragment oe-core/yocto/sstate-mirror-cdn
 
 .. note::
 
@@ -107,7 +107,7 @@
 
 例如，以下命令禁用 :ref:`ref-fragments-core-yocto-sstate-mirror-cdn` 片段::
 
-   bitbake-config-build disable-fragment core/yocto/sstate-mirror-cdn
+   bitbake-config-build disable-fragment oe-core/yocto/sstate-mirror-cdn
 
 :term:`内置片段 <Built-in Fragment>` 的禁用方式也相同。
 例如，以下命令禁用 ``machine/qemuarm64`` 片段::
@@ -166,10 +166,10 @@ Yocto Project 片段
 
 .. _ref-fragments-core-yocto-sstate-mirror-cdn:
 
-``core/yocto/sstate-mirror-cdn``
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+``oe-core/yocto/sstate-mirror-cdn``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-``core/yocto/sstate-mirror-cdn`` :term:`configuration fragment` 可用于
+``oe-core/yocto/sstate-mirror-cdn`` :term:`configuration fragment` 可用于
 设置 :term:`BB_HASHSERVE_UPSTREAM` 和 :term:`SSTATE_MIRRORS`，
 以使用标准 Yocto 构建配置的预构建
 :ref:`共享状态缓存 <overview-manual/concepts:shared state cache>` 产物。
@@ -181,18 +181,18 @@ Yocto Project 片段
 
 .. _ref-fragments-root-login-with-empty-password:
 
-``core/yocto/root-login-with-empty-password``
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+``oe-core/yocto/root-login-with-empty-password``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-``core/yocto/root-login-with-empty-password`` :term:`configuration fragment`
+``oe-core/yocto/root-login-with-empty-password`` :term:`configuration fragment`
 可用于允许 ``root`` 用户通过串口控制台和 SSH 无密码登录。
 
 .. _ref-fragments-core-yocto-sbom-cve-check:
 
-``core/yocto/sbom-cve-check``
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+``oe-core/yocto/sbom-cve-check``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-``core/yocto/sbom-cve-check`` :term:`configuration fragment` 可用于配置构建，
+``oe-core/yocto/sbom-cve-check`` :term:`configuration fragment` 可用于配置构建，
 使其使用 :ref:`ref-classes-sbom-cve-check` 类。
 
 此配置片段执行以下操作：
@@ -208,10 +208,10 @@ Yocto Project 片段
 
 .. _ref-fragments-core-yocto-monitor-disk-space:
 
-``core/yocto/monitor-disk-space``
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+``oe-core/yocto/monitor-disk-space``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-``core/yocto/monitor-disk-space`` :term:`configuration fragment` 通过为
+``oe-core/yocto/monitor-disk-space`` :term:`configuration fragment` 通过为
 :term:`BB_DISKMON_DIRS` 变量设置合理的值，在构建所用磁盘空间不足时
 产生警告或错误。有关更多信息，请参阅 :term:`BB_DISKMON_DIRS` 的定义。
 
@@ -224,46 +224,46 @@ Yocto Project Autobuilder 片段
 
 .. _ref-fragment-core-yocto-autobuilder-autobuilder:
 
-``core/yocto-autobuilder/autobuilder``
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+``oe-core/yocto-autobuilder/autobuilder``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-``core/yocto-autobuilder/autobuilder`` 片段定义由
+``oe-core/yocto-autobuilder/autobuilder`` 片段定义由
 Yocto Project Autobuilder 发起的构建所使用的公共变量。
 
 .. _ref-fragment-core-yocto-autobuilder-autobuilder-resource-constraints:
 
-``core/yocto-autobuilder/autobuilder-resource-constraints``
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+``oe-core/yocto-autobuilder/autobuilder-resource-constraints``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-``core/yocto-autobuilder/autobuilder`` 片段定义用于限制
+``oe-core/yocto-autobuilder/autobuilder`` 片段定义用于限制
 Yocto Project Autobuilder 构建期间资源使用量的变量。
 有关限制资源的更多详情，请参阅《Yocto Project 开发任务手册》的
 :doc:`/dev-manual/limiting-resources` 一节。
 
 .. _ref-fragment-core-yocto-autobuilder-multilib-mips64-n32:
 
-``core/yocto-autobuilder/multilib-mips64-n32``
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+``oe-core/yocto-autobuilder/multilib-mips64-n32``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-``core/yocto-autobuilder/multilib-mips64-n32`` 片段为
+``oe-core/yocto-autobuilder/multilib-mips64-n32`` 片段为
 :wikipedia:`MIPS64 <MIPS_architecture>` 机器启用三架构的
 :ref:`multilib <dev-manual/libraries:Combining Multiple Versions of Library Files into One Image>`
 配置，其中包括 ``mips64-n32``、``mips64`` 和 ``mips32r2``。
 
 .. _ref-fragment-core-yocto-autobuilder-multilib-x86-lib32:
 
-``core/yocto-autobuilder/multilib-x86-lib32``
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+``oe-core/yocto-autobuilder/multilib-x86-lib32``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-``core/yocto-autobuilder/multilib-x86-lib32`` 片段启用
+``oe-core/yocto-autobuilder/multilib-x86-lib32`` 片段启用
 :ref:`multilib <dev-manual/libraries:Combining Multiple Versions of Library Files into One Image>`
 配置，以便在 64 位 :wikipedia:`X86 <X86>` 构建中支持 32 位库。
 
 .. _ref-fragment-core-yocto-autobuilder-multilib-x86-lib64:
 
-``core/yocto-autobuilder/multilib-x86-lib64``
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+``oe-core/yocto-autobuilder/multilib-x86-lib64``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-``core/yocto-autobuilder/multilib-x86-lib64`` 片段启用
+``oe-core/yocto-autobuilder/multilib-x86-lib64`` 片段启用
 :ref:`multilib <dev-manual/libraries:Combining Multiple Versions of Library Files into One Image>`
 配置，以便在 32 位 :wikipedia:`X86 <X86>` 构建中支持 64 位库。

@@ -29,11 +29,11 @@ Yocto Project 为 :term:`OpenEmbedded-Core (OE-Core)` 中的软件包维护
 
 .. code-block:: console
 
-   $ bitbake-config-build enable-fragment core/yocto/sbom-cve-check
+   $ bitbake-config-build enable-fragment oe-core/yocto/sbom-cve-check
 
 或者在 :term:`configuration file` 中添加以下语句::
 
-   OE_FRAGMENTS += "core/yocto/sbom-cve-check"
+   OE_FRAGMENTS += "oe-core/yocto/sbom-cve-check"
 
 这会启用 :ref:`ref-classes-sbom-cve-check` 类，并应用其推荐设置。
 
@@ -80,7 +80,7 @@ CVE 数据库中包含一些较早且不完整的条目，已判定它们不影�
      "package": [
        {
          "name": "glibc",
-         "layer": "core",
+         "layer": "oe-core",
          "version": "2.43+git",
          "products": [
            {

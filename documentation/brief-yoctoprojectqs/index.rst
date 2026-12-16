@@ -293,7 +293,7 @@ an entire Linux distribution, including the toolchain, from source.
 
     .. code-block:: console
 
-       $ bitbake-config-build enable-fragment core/yocto/root-login-with-empty-password
+       $ bitbake-config-build enable-fragment oe-core/yocto/root-login-with-empty-password
 
     .. note::
 
@@ -307,7 +307,7 @@ an entire Linux distribution, including the toolchain, from source.
        To use such mirrors, enable the
        :ref:`ref-fragments-core-yocto-sstate-mirror-cdn` fragment::
 
-          $ bitbake-config-build enable-fragment core/yocto/sstate-mirror-cdn
+          $ bitbake-config-build enable-fragment oe-core/yocto/sstate-mirror-cdn
 
        The hash equivalence server needs the websockets python module version 9.1
        or later. Debian GNU/Linux 12 (Bookworm) and later, Fedora, CentOS Stream

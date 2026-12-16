@@ -267,7 +267,7 @@ Cooked 模式使用 :term:`Build Directory` 中的产物，不必在命令中指
 .. code-block:: text
 
    meta-yocto/meta-yocto-bsp/files/wic
-   openembedded-core/files/wic
+   openembedded-core/meta/files/wic
 
 
 列出可用文件：

@@ -2728,7 +2728,7 @@ fragment:
 
 .. code-block:: console
 
-   $ bitbake-config-build enable-fragment core/yocto/sbom-cve-check
+   $ bitbake-config-build enable-fragment oe-core/yocto/sbom-cve-check
 
 After building an image, ``sbom-cve-check`` will generate one or more reports in
 the :term:`DEPLOY_DIR_IMAGE` directory depending on the current value of

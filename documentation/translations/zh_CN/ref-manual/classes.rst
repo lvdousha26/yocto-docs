@@ -2290,7 +2290,7 @@ OpenEmbedded 构建可能占用大量空间，其中一部分是各配方在
 
 .. code-block:: console
 
-   $ bitbake-config-build enable-fragment core/yocto/sbom-cve-check
+   $ bitbake-config-build enable-fragment oe-core/yocto/sbom-cve-check
 
 
 镜像构建后，根据 :term:`SBOM_CVE_CHECK_EXPORT_VARS` 当前值，
