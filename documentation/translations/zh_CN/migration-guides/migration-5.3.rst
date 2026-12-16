@@ -74,16 +74,16 @@ Git 获取器现在解包到 :term:`BB_GIT_DEFAULT_DESTSUFFIX` 目录，
 
 可以用以下 sed 命令移除整个层中的 S = "${WORKDIR}/git 设置::
 
-   sed -i "/^S = \"\${WORKDIR}\/git\"/d" `find . -name '*.bb' -o -name '*.inc' -o -name '*.bbclass'`
+   $ sed -i "/^S = \"\${WORKDIR}\/git\"/d" `find . -name '*.bb' -o -name '*.inc' -o -name '*.bbclass'`
 
 随后，以下命令可将剩余的 :term:`S` 赋值改为引用 :term:`UNPACKDIR`，
 而不是 :term:`WORKDIR`::
 
-   sed -i "s/^S = \"\${WORKDIR}\//S = \"\${UNPACKDIR}\//g" `find . -name '*.bb' -o -name '*.inc' -o -name '*.bbclass'`
+   $ sed -i "s/^S = \"\${WORKDIR}\//S = \"\${UNPACKDIR}\//g" `find . -name '*.bb' -o -name '*.inc' -o -name '*.bbclass'`
 
 第一项修改可能产生许多连续空行，可用以下命令移除::
 
-   sed -i -z -E 's/([ \t\f\v\r]*\n){3,}/\n\n/g' `find . -name '*.bb' -o -name '*.inc'`
+   $ sed -i -z -E 's/([ \t\f\v\r]*\n){3,}/\n\n/g' `find . -name '*.bb' -o -name '*.inc'`
 
 
 BitBake Git 获取器的 ``tag`` 参数
@@ -280,11 +280,11 @@ systemd 可预测接口命名不再默认使用 MAC 策略
 
    #. 使用专门的 FIT 镜像配方，而不是基础内核配方。例如，不再使用::
 
-         bitbake linux-yocto
+         $ bitbake linux-yocto
 
       现在改用以下命令构建 FIT 镜像::
 
-         bitbake linux-yocto-fitimage
+         $ bitbake linux-yocto-fitimage
 
       对于自定义内核配方，通常应创建相应的自定义 FIT 镜像配方。
 

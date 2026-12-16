@@ -151,7 +151,7 @@
       :oe_git:`resulttool </openembedded-core/tree/scripts/resulttool>` 的薄包装。
       以下命令曾帮助发现并修复 ``quilt`` ptest 的回归::
 
-         yocto_testresults_query.py regression-report 4.2_M1 4.2_M2
+         $ yocto_testresults_query.py regression-report 4.2_M1 4.2_M2
 
       参见 `回归检测博文
       <https://bootlin.com/blog/continuous-integration-in-yocto-improving-the-regressions-detection/>`__。

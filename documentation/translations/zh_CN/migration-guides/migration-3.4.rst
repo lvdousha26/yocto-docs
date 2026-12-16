@@ -53,7 +53,7 @@
 覆盖，其上下文是特定任务。调优覆盖又是一种特殊情况：有些代码将其作为覆盖使用，
 有些则不是。我们计划让调优代码未来更一致地使用覆盖。
 
-某些变量不使用覆盖语法，包括 ``layer.conf`` 中 :term:`BBFILE_PATTERN` 等变量的
+某些变量不使用覆盖语法，包括 ``layer.conf`` 中 ``BBFILE_PATTERN`` 等变量的
 后缀、:term:`SRCREV`\ ``_xxx`` （其中 ``xxx`` 是 :term:`SRC_URI` 中的名称），
 以及 :term:`PREFERRED_VERSION`\ ``_xxx``。尤其是 ``layer.conf`` 的后缀可能与
 :term:`DISTRO` 覆盖同名，容易混淆。发现这些问题后，我们计划进一步改善一致性。

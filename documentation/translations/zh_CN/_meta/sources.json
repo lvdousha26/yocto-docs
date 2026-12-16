@@ -368,9 +368,9 @@
       "translation_sha256": "81fc855f40514370305be73e6c8747ca5d935f5a5ab2b5e957ace05270dc76ce"
     },
     "migration-guides/migration-2.1.rst": {
-      "upstream_sha256": "67e786973939eb9f3764c297b7dd95344b4904e3c50a57bb6291da199bb463de",
-      "source_sha256": "67e786973939eb9f3764c297b7dd95344b4904e3c50a57bb6291da199bb463de",
-      "translation_sha256": "dc2a6100ea54d08250e4297aa1307b0418565c2efca0277690efaa4b06913742"
+      "upstream_sha256": "70ef2f0da6e91e278fce435899049c7fcbdb06dbed11a63fe3d5362d5a334dec",
+      "source_sha256": "70ef2f0da6e91e278fce435899049c7fcbdb06dbed11a63fe3d5362d5a334dec",
+      "translation_sha256": "608d12dec7beba5254dbcf629aa0593aa51133a343638f3b6b6ca261eb4600d3"
     },
     "migration-guides/migration-2.2.rst": {
       "upstream_sha256": "ffce1afeb5a4143fc8ba2bd1891c395b81cf78b3de065650f0090814f16e856b",
@@ -388,9 +388,9 @@
       "translation_sha256": "a85047787aa148b2725a8bee1ccbea0b96d21545ba5a61478237f532162d56c0"
     },
     "migration-guides/migration-2.5.rst": {
-      "upstream_sha256": "3ed99706c664a177c056e97bf9ce6e7e419263e8c1a4205de44521112a14a05b",
-      "source_sha256": "3ed99706c664a177c056e97bf9ce6e7e419263e8c1a4205de44521112a14a05b",
-      "translation_sha256": "765c266e967bd8ec9400caabc858d538de72dea839a41d1526fbfe5e358a2c64"
+      "upstream_sha256": "b234b3fb5aa0c5cd1b1ebd123b406f872e5620857f90ec4be75c40d773817b80",
+      "source_sha256": "b234b3fb5aa0c5cd1b1ebd123b406f872e5620857f90ec4be75c40d773817b80",
+      "translation_sha256": "d99ba6e8a900e36e302deb4f51fcead3fbfea499e5637fc7c819285120b2e696"
     },
     "migration-guides/migration-2.6.rst": {
       "upstream_sha256": "0ac76bc97a3fb42cffb4226df3eee87f2aa8b414ab8ccdbdb6b338517d7e7836",
@@ -398,9 +398,9 @@
       "translation_sha256": "68af18f70d702d873446cc73a577acd329083b9ab03a472042800b396e2ea3a3"
     },
     "migration-guides/migration-2.7.rst": {
-      "upstream_sha256": "b0fcece0e11a0effc5f7c058503fa540c47cc061cc8416d5899f54fc14aa4c37",
-      "source_sha256": "b0fcece0e11a0effc5f7c058503fa540c47cc061cc8416d5899f54fc14aa4c37",
-      "translation_sha256": "ad07a6c8f43bbfa3cae7c913b017643cb91c83de108043c9486d062b2372d777"
+      "upstream_sha256": "b436c3a3958b6a7b6584f79f173fca67f3a920d8cd5229d270569f37729dd3a0",
+      "source_sha256": "b436c3a3958b6a7b6584f79f173fca67f3a920d8cd5229d270569f37729dd3a0",
+      "translation_sha256": "304235b148b4a28cc036b41262d8353415b6fb29af083fc0c2dcdd42b1147674"
     },
     "migration-guides/migration-3.0.rst": {
       "upstream_sha256": "b26edee9ad530ff6f28449c8b0a02411cdf15ce48ea4f98e30a575156358fc85",
@@ -413,9 +413,9 @@
       "translation_sha256": "0d9154085f6d137fd7fb7a1093d40b08135541ee7c0473a4a8e3677ef9ebb71b"
     },
     "migration-guides/migration-3.2.rst": {
-      "upstream_sha256": "8bd9a231b2e5dcd6854b120fe1159f0179dd187503efd9a286f651bf21f3da28",
-      "source_sha256": "8bd9a231b2e5dcd6854b120fe1159f0179dd187503efd9a286f651bf21f3da28",
-      "translation_sha256": "3b6a825013b928eb1cda10fd5da2ff8634207bcabc049d8d7a5f801b4beace74"
+      "upstream_sha256": "28eb9af8262909c9447b4b76234e7d131b9fde0faa94662aa8f5a9c0efa012c6",
+      "source_sha256": "28eb9af8262909c9447b4b76234e7d131b9fde0faa94662aa8f5a9c0efa012c6",
+      "translation_sha256": "0123ab7d9e3673ad23a6428366899937d93f3986ff781b26cac4e5e54649645a"
     },
     "migration-guides/migration-3.3.rst": {
       "upstream_sha256": "fbd4ce5728183d59f9c83968a716bd7bb448be18fedab046711a9b8b34ac64e6",
@@ -423,14 +423,14 @@
       "translation_sha256": "e00f735d440648b8a5a7f1eb1e1003935882c7f348b83866efa8777616e0aeb5"
     },
     "migration-guides/migration-3.4.rst": {
-      "upstream_sha256": "7b63c91624bbd029a0ed65981d322c30664d0c88b4ff250dbd5677324714ffda",
-      "source_sha256": "7b63c91624bbd029a0ed65981d322c30664d0c88b4ff250dbd5677324714ffda",
-      "translation_sha256": "a947eca0f6201b1a575499e0e82b6dc2e6fc16efac45abdc28ae8635fb0c0909"
+      "upstream_sha256": "69e2582e2f7e5b37a36e33632d11cb02b3925238cf5bc0a1bd211495b3686a56",
+      "source_sha256": "69e2582e2f7e5b37a36e33632d11cb02b3925238cf5bc0a1bd211495b3686a56",
+      "translation_sha256": "8a5b67536782b639d95c8e8b04456d1af806a18a83149dddfbb500557c618ba5"
     },
     "migration-guides/migration-4.0.rst": {
-      "upstream_sha256": "a21d10f6d76f95c0b56433b49ffb7981410677e8c53559959d0f0cd1a5481739",
-      "source_sha256": "a21d10f6d76f95c0b56433b49ffb7981410677e8c53559959d0f0cd1a5481739",
-      "translation_sha256": "c4efbe02217a68b56c3bffee474c898e33ef91bd915218dd23c5f7713a469865"
+      "upstream_sha256": "c2986582b63967fc8ae2bf6d65e2ae01a5439b9f4d109649aa2d2b552cf6574e",
+      "source_sha256": "c2986582b63967fc8ae2bf6d65e2ae01a5439b9f4d109649aa2d2b552cf6574e",
+      "translation_sha256": "810e0f78418d9ba82776695fc08f87ef66dc4edba001e338b9864d6320b09882"
     },
     "migration-guides/migration-4.1.rst": {
       "upstream_sha256": "8e71487587e0c1a4405ca0a1972d6203314e6c6f29ccc61381acb415a7d9b35a",
@@ -458,14 +458,14 @@
       "translation_sha256": "9b1b6af2c0defbbe17e5f2f263c350586aeea9646b16d3a229660e1bdb6e1513"
     },
     "migration-guides/migration-5.2.rst": {
-      "upstream_sha256": "7a1f6d653ded7b86eb069fc42973ab3c19e181c706e566983e0a04d749f545f0",
-      "source_sha256": "7a1f6d653ded7b86eb069fc42973ab3c19e181c706e566983e0a04d749f545f0",
-      "translation_sha256": "a341f3d697c13ab9e45fb6509b696e6861209a8e08faeeb24c6eb136fb64b920"
+      "upstream_sha256": "16bd65d595e7554381965b6ee54add76c45bcda00eb772963eb3286ee9ba700a",
+      "source_sha256": "16bd65d595e7554381965b6ee54add76c45bcda00eb772963eb3286ee9ba700a",
+      "translation_sha256": "6b5a956fd523a512fe3725cf88e068a0f9be997e266cef99a2bdc4cb0ea72bdf"
     },
     "migration-guides/migration-5.3.rst": {
-      "upstream_sha256": "2d503b9290783365d4be4012eae6bf956208c78383e7d4585f38f02b66a03cb4",
-      "source_sha256": "2d503b9290783365d4be4012eae6bf956208c78383e7d4585f38f02b66a03cb4",
-      "translation_sha256": "f8875907e126ab075cbb9d1b5b7e129f2fb2bb8e38967f6f50b06d8ad7fbe6b0"
+      "upstream_sha256": "37869ff9854a7e5e7b54260185189d285bc5e18acb24bb6949713e80a08ca486",
+      "source_sha256": "37869ff9854a7e5e7b54260185189d285bc5e18acb24bb6949713e80a08ca486",
+      "translation_sha256": "1cffe6f49d9f8459ad6fccf2fe24d1b6ccb544fa3d4e039f09dd2b6d90451a3d"
     },
     "migration-guides/migration-6.0.rst": {
       "upstream_sha256": "d115a9696b2671873d7006925414f65ca55336a37e1784ce267f15b06ecc093b",
@@ -508,9 +508,9 @@
       "translation_sha256": "87182afc5c8552491bd69e2e1026d5484a0a445788df57d884dd9d1e687bc7b5"
     },
     "migration-guides/release-5.0.rst": {
-      "upstream_sha256": "c5c2a7ae5d16387e67ad8348ac4ed9df25dd87085fc579e7ed36f500b0a5ea56",
-      "source_sha256": "c5c2a7ae5d16387e67ad8348ac4ed9df25dd87085fc579e7ed36f500b0a5ea56",
-      "translation_sha256": "45956f0ff3c393e56eec76533b08cbebfc2f93136217040a40e17748ba1c2bd9"
+      "upstream_sha256": "54f09392c4ee58c7f017c5bddc4b3faf4ed67c55174480279c78edbc6c52bccf",
+      "source_sha256": "54f09392c4ee58c7f017c5bddc4b3faf4ed67c55174480279c78edbc6c52bccf",
+      "translation_sha256": "c747a7843e00535b9f59a4076cf2a3db1060b464ca43157a14a004a1f34ca120"
     },
     "migration-guides/release-5.1.rst": {
       "upstream_sha256": "3c9d811cba036b857f9be919288297ed352e05b31a66b5c606873f73da0180e4",
@@ -788,9 +788,9 @@
       "translation_sha256": "00f814b696fcd73172443ec7703a5aac4ef407b8c0e5261ef5371e50bcfcc6a8"
     },
     "migration-guides/release-notes-4.2.rst": {
-      "upstream_sha256": "4a2c39fd2ea10525248640f5c3b674fe254421692e553fab8c12feeade411285",
-      "source_sha256": "4a2c39fd2ea10525248640f5c3b674fe254421692e553fab8c12feeade411285",
-      "translation_sha256": "a1e4b46c9210e5c1d4334d93971d338e7d4b8c781ef2ad3c288f3915729c213c"
+      "upstream_sha256": "cc390f47e5a5da6579e486720c6e1c144f8fb9dbd3c827e7c1ac530c44a6c2ae",
+      "source_sha256": "cc390f47e5a5da6579e486720c6e1c144f8fb9dbd3c827e7c1ac530c44a6c2ae",
+      "translation_sha256": "b1de82b3d8e22fd9490ff9904760c37f00ce4c5b108d245ad905ceae225678a0"
     },
     "migration-guides/release-notes-4.3.1.rst": {
       "upstream_sha256": "4cea0426ed94f8b1adfca10a9ffcd1520ef97208195721ba18b397b9b40aa089",
@@ -881,6 +881,11 @@
       "upstream_sha256": "a1cb50cedfd9d7e1c4752f625ea0ad0482931139d354ac411b63d9a3ce4c080f",
       "source_sha256": "a1cb50cedfd9d7e1c4752f625ea0ad0482931139d354ac411b63d9a3ce4c080f",
       "translation_sha256": "a661cb311edbec20e3e0dbdf846ef231c38317b2e01a95e26aae08b929bf6507"
+    },
+    "migration-guides/release-notes-5.0.21.rst": {
+      "upstream_sha256": "b418dfae048f9334720d1a01170dbc195e47461c0e353ff51dcdd4f2f34319bb",
+      "source_sha256": "b418dfae048f9334720d1a01170dbc195e47461c0e353ff51dcdd4f2f34319bb",
+      "translation_sha256": "bbce0ff87dd0e22b0b32ffab1ea6cd98835c1836457196ef28ea75e3834f5755"
     },
     "migration-guides/release-notes-5.0.3.rst": {
       "upstream_sha256": "77422dd7894708196549aa2122aed7718b739c5e82ef1c4a6f3a543c2f161d7c",
@@ -993,9 +998,9 @@
       "translation_sha256": "6807d585f07fb3c00d2bc8a3f2b73553c63c50ba4fd405f4751beadcfe466757"
     },
     "migration-guides/release-notes-5.3.rst": {
-      "upstream_sha256": "002c102399b2600192e1fc1c9ee359435fdc89dce53b523ccb9ac3db84c5fd6b",
-      "source_sha256": "002c102399b2600192e1fc1c9ee359435fdc89dce53b523ccb9ac3db84c5fd6b",
-      "translation_sha256": "49b437c2a9e8140cfdc19e13bf3970b6f31ba0a1185e751d15abb72c3107c93c"
+      "upstream_sha256": "00961a0d3091ad18f8b7957a755af268c668cf798ddd0678142fa3730cba48f0",
+      "source_sha256": "00961a0d3091ad18f8b7957a755af268c668cf798ddd0678142fa3730cba48f0",
+      "translation_sha256": "c380ae7388b0e2308e8214a704329a920bc0579e316763f70189bd0d33c6bc4a"
     },
     "migration-guides/release-notes-6.0.1.rst": {
       "upstream_sha256": "8f54bea1172ef3a66ab5161cb1f0ed363230ab745dfc746500751a40f9445e6b",

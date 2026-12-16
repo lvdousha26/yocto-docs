@@ -220,7 +220,7 @@ honister（3.4）已默认禁用预链接，但仍允许按需启用。然而，
 - Python 开发 shell（原名 ``devpyshell``）重命名为 ``pydevshell``。
   现在通过以下命令启动::
 
-     bitbake <target> -c pydevshell
+     $ bitbake <target> -c pydevshell
 
 - 不再生成 ``packagegroups-core-full-cmdline-libs`` 软件包组，
   因为库通常应由依赖关系引入。请移除所有相关引用。

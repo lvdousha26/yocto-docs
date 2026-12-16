@@ -364,7 +364,7 @@
 
       -  可用快照模式运行压缩镜像。例如 :term:`IMAGE_FSTYPES` 包含 ``ext4.zst`` 时::
 
-            runqemu snapshot ext4.zst <image-recipe>
+            $ runqemu snapshot ext4.zst <image-recipe>
 
       -  支持 erofs。
 

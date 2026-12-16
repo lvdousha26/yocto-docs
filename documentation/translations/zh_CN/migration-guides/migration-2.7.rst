@@ -15,7 +15,7 @@ BitBake 有以下变更：
 -  BitBake 现在会检查元数据中的匿名 Python 函数和纯 Python 函数
    （例如 ``def funcname:``）是否使用制表符缩进，若发现则产生警告。
 
--  BitBake 现在会检查 :term:`BBFILE_COLLECTIONS` 中的重复条目，若发现则报错。
+-  BitBake 现在会检查 ``BBFILE_COLLECTIONS`` 中的重复条目，若发现则报错。
 
 .. _migration-2.7-eclipse-support-dropped:
 

@@ -170,26 +170,26 @@ Git 获取器：移除单个 URL 对应多个修订版本的支持
 BitBake 已移除 :term:`SRC_URI` 中单个 URL 对应多个 Git 修订版本的支持，
 因此不再支持以下语法::
 
-   SRC_URI = "git://some.host/somepath;bareclone=1;branch=branchX,branchY;name=nameX,nameY"
-   SRCREV_nameX = "xxxxxxxxxxxxxxxxxxxx"
-   SRCREV_nameY = "yyyyyyyyyyyyyyyyyyyy"
+   SRC_URI = "git://<some.host>/<somepath>;bareclone=1;branch=<branchX>,<branchY>;name=<nameX>,<nameY>"
+   SRCREV_<nameX> = "<revision SHA for nameX>"
+   SRCREV_<nameY> = "<revision SHA for nameY>"
 
 核心仓库很少使用这一机制，因为它仅适用于由配方自行处理 Git 检出的裸克隆
 （:term:`SRC_URI` 的 ``bareclone=1`` 选项）。移除此支持简化了多处代码逻辑。
 
 如果某个配方使用此机制，可以将源码获取拆分为两个独立条目::
 
-   SRC_URI = "git://some.host/somepath;bareclone=1;branch=branchX;name=nameX \
-              git://some.host/somepath;bareclone=1;branch=branchY;name=nameY"
-   SRCREV_nameX = "xxxxxxxxxxxxxxxxxxxx"
-   SRCREV_nameY = "yyyyyyyyyyyyyyyyyyyy"
+   SRC_URI = "git://<some.host>/<somepath>;bareclone=1;branch=<branchX>;name=<nameX> \
+              git://<some.host>/<somepath>;bareclone=1;branch=<branchY>;name=<nameY>"
+   SRCREV_<nameX> = "<revision SHA for nameX>"
+   SRCREV_<nameY> = "<revision SHA for nameY>"
 
 Git 获取器：:term:`SRC_URI` 现在必须提供 branch 参数
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 在 :term:`SRC_URI` 中指定 Git 仓库时，现在必须提供 ``branch`` 参数，例如::
 
-   SRC_URI = "git://some.host/somepath;branch=branchX"
+   SRC_URI = "git://<some.host>/<somepath>;branch=<branchX>"
 
 缺少 ``branch`` 参数过去仅产生警告，现在则会报错。
 

@@ -99,11 +99,11 @@ BitBake 变更
    ``checkuriall``，以及 ``distrodata`` 和 :ref:`ref-classes-archiver` 提供的
    ``*all`` 任务。BitBake 可通过选项对任意任务执行此操作。例如::
 
-      bitbake <target> -c fetchall
+      $ bitbake <target> -c fetchall
 
    现在应替换为::
 
-      bitbake <target> --runall=fetch
+      $ bitbake <target> --runall=fetch
 
 .. _migration-2.5-python-and-python3-changes:
 

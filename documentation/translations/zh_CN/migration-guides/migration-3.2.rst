@@ -86,7 +86,7 @@ multilib，就需要确保依赖的软件包名称带有 ``${MLPREFIX}`` 前缀�
 例如，以下内容来自 ``alsa-plugins`` 配方::
 
     PACKAGES += "${@bb.utils.contains('PACKAGECONFIG', 'pulseaudio', 'alsa-plugins-pulseaudio-conf', '', d)}"
-    ...
+    # ... elsewhere in the same recipe ...
     RDEPENDS_${PN}-pulseaudio-conf += "\
             ${MLPREFIX}libasound-module-conf-pulse \
             ${MLPREFIX}libasound-module-ctl-pulse \
