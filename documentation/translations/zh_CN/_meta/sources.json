@@ -1154,8 +1154,8 @@
     },
     "ref-manual/variables.rst": {
       "upstream_sha256": "cd3134c47d5bf9332e8244a6bc683f88f7ae5d834cc370768b7856b96623a6f5",
-      "source_sha256": "cd3134c47d5bf9332e8244a6bc683f88f7ae5d834cc370768b7856b96623a6f5",
-      "translation_sha256": "e33029151cadb038ab0bf23e071498677e10948cf9615435be46d6e920e60ec6"
+      "source_sha256": "26f0ddca63b8fc36421adfacb54f7e6d03f5b3cbd70ec1ba921e7dd0f2474f87",
+      "translation_sha256": "399f85a2bf9c7fa9a73941de584f4767e90c10840f70094b7d201a3c3e7d7d7f"
     },
     "ref-manual/varlocality.rst": {
       "upstream_sha256": "4fab9ee27f925ef6a79cc90a1124fedabe76b05f116b1fd3eefc82259697a18e",

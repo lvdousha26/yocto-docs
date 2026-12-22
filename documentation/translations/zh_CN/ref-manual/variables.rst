@@ -4371,9 +4371,6 @@
       在 layer.conf 中提供当前层路径。
       文件之外不可用，引用在该文件解析完成时立即展开。
 
-   :term:`LAYERDIR_RE`
-      见《BitBake 手册》的 :term:`bitbake:LAYERDIR_RE`。
-
    :term:`LAYERRECOMMENDS`
       推荐与本层一起使用的层列表，以空格分隔。
       可在层名末尾添加推荐版本，例如::
